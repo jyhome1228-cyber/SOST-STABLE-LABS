@@ -4,3 +4,5 @@ Disallow: /admin.html
 Disallow: /kakao-preview.html
 
 Sitemap: https://sostlabs.com/sitemap.xml
+
+# Search crawlers including OAI-SearchBot inherit the public access rules unless separately configured.
